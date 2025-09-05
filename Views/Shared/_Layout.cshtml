@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <meta name="viewport" content="width=device-width" />
+    <link href="~/lib/bootstrap/css/bootstrap.css" rel="stylesheet" />
+    <title>Index</title>
+</head>
+<body>
+    <header>
+        <center>
+@*             @Html.ActionLink("Home", "Index", "Home", new { }, new { @class = "btn btn-primary" })
+            @Html.ActionLink("Privacy", "Privacy", "Home", new { }, new { @class = "btn btn-warning" })
+            @Html.ActionLink("ContactUs", "ContactUs", "Home", new { }, new { @class = "btn btn-danger" })
+            @Html.ActionLink("AboutUs", "AboutUs", "Home", new { }, new { @class = "btn btn-success" })
+            @Html.ActionLink("Login", "Login", "Accounts", new { }, new { @class = "btn btn-success" }) *@
+            
+            <a class="btn btn-primary" asp-action="Index" asp-controller="Home">Home</a>
+            <a class="btn btn-warning" asp-action="Home" asp-controller="Privacy">Privacy</a>
+            <a class="btn btn-danger" asp-action="Home" asp-controller="ContactUs">ContactUs</a>
+            <a class="btn btn-success" asp-action="Home" asp-controller="AboutUs">AboutUs</a>
+            <a class="btn btn-success" asp-action="Accounts" asp-controller="Login">Login</a>
+            
+        </center>
+    </header>
+    <div>
+        @RenderBody()
+    </div>
+
+    <script src="~/lib/bootstrap/js/bootstrap.js"></script>
+    <script src="~/lib/bootstrap/js/bootstrap.min.js"></script>
+</body>
+</html>
